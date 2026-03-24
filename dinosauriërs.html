@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinosauriërs</title>
+</head>
+<body>
+    <noscript style="color: red;">
+        Gelieve JavaScript in te schakelen
+    </noscript>
+    <script>
+        let dinosaur_species = "allosaurus";
+        console.log(typeof dinosaur_species);
+        dinosaur_species = dinosaur_species.substr(0,1).toUpperCase()+dinosaur_species.substr(1);
+        let era;
+        let chance_of_survival;
+        let color;
+        let sentence;
+
+        if(dinosaur_species == ""){
+            console.log("Gelieve een dinosaurussoort in te vullen.");
+        } else{
+            switch(dinosaur_species){
+                case "Plateosaurus":
+                    era = "Trias";
+                    chance_of_survival = 60;
+                    color = "orange";
+                    sentence = "leefde tijdens het";
+                break;
+                case "Brachiosaurus":
+                case "Allosaurus":
+                case "Stegosaurus":
+                    era = "Jura";
+                    chance_of_survival = 75;
+                    color = "lightgreen";
+                    sentence = "leefde tijdens het";
+                break;
+                case "Tyrannosaurus Rex":
+                case "Triceratops":
+                case "Ankylosaurus":
+                    era = "Krijt";
+                    chance_of_survival = 65;
+                    color = "darkgreen";
+                    sentence = "zag het levenslicht in het";
+                break;
+                default:
+                    era = "Krijt";
+                    chance_of_survival = 65;
+                    color = "darkgreen";
+                    sentence = "zag het levenslicht in het";
+            }
+            chance_of_survival = Math.floor(chance_of_survival + (Math.random() * 21 - 10));
+
+            document.write("De <b>"+dinosaur_species+"</b> " +sentence+ " <span style='color:"+color+ ";'><b>"+era+"</b></span> en had een overlevingskans van "+chance_of_survival+"%.");
+        }
+        // Opdracht 5 vond ik het moeilijkst, hieraan heb ik dan ook het langst gezeten. Maar ik denk (hoop) dat mijn berekening nu wel echt klopt. Heb het meermaals getest en ik kom toch altijd max 10 meer of minder uit dan het overlevingsgemiddelde. Ook had ik eerst mijn berekening boven mijn switch structuur gezet, waardoor de berekening uiteraard niets deed... Uiteindelijk gevonden dat ik het erachter moest zetten.
+    </script>
+</body>
+</html>
