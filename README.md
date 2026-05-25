@@ -1,15 +1,15 @@
-Dinosauriërs‑tijdperk‑checker
+Dinosaur Era Checker
 
-Dit project heb ik gemaakt tijdens mijn opleiding Clientside-scripting
+Interactive web application created during my Clientside Scripting course.
 
-Functionaliteit:
-Webapp die op basis van een ingegeven dinosaurussoort het juiste tijdperk toont.
-Toont overlevingskans op basis van tijdperk + random variatie.
-Niet‑herkende dino’s krijgen standaarduitvoer.
-Correct gebruik van hoofdletters en opmaak per tijdperk.
-Console‑checks en foutmeldingen inbegrepen.
+Features:
+- Displays the correct era based on the entered dinosaur species
+- Calculates survival chance using era data and random variation
+- Default output for unrecognized dinosaurs
+- Era-specific formatting and capitalization
+- Includes console checks and error handling
 
-Technologie:
-HTML
-CSS
-JavaScript
+Technologies:
+- HTML
+- CSS
+- JavaScript
